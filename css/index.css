@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&family=Figtree:ital,wght@0,300..900;1,300..900&family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
+
+
+.font-1 {
+  font-family: "Bitcount Single", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0;
+}
+
+.font-2 {
+  font-family: "Sansation", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.font-2-bolder {
+  font-family: "Sansation", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+
+
+
+.font-3 {
+  font-family: "Figtree", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    max-width: 100%;
+}
+
+body{
+    background-color: rgb(231, 239, 239);
+}
+
+header{
+    background-color: rgb(179, 192, 192);
+    padding: 15px;
+    text-align: center;
+}
+
+.mini-logo{
+    height: 100px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 15px rgb(155, 151, 151);
+}
+
+header h1{
+    padding-top: 5px;
+}
+
+main h2, main h3 {
+    padding: 10px;
+    text-align: center;
+}
+
+section{
+    margin-top: 50px;
+    padding-top: 50px;
+}
+
+.section-background-0{
+    background: linear-gradient(to bottom, rgba(195, 208, 208, 0.268), rgb(207, 222, 221), rgba(255, 255, 255, 0.279));
+}
+
+.section-background-1{
+background: linear-gradient(to bottom, rgba(195, 208, 208, 0.268), rgb(206, 220, 219), rgba(255, 255, 255, 0.279));
+}
+
+.text-about{
+    width: 75%;
+    text-align: justify;
+    margin-left: auto;
+    margin-right: auto;
+    padding-bottom: 30px;
+}
+
+.card {
+    width: 100%;
+    background-color: rgba(225, 233, 231, 0.628);
+    border-style: none;
+}
+
+.card-img{
+    width: 400px;
+}
+
+.carousel-caption{
+    width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+    background: radial-gradient(circle, rgba(72, 68, 68, 0.747), rgba(255, 255, 255, 0)) ;
+    border-radius: 20px;
+}
+
